@@ -139,6 +139,7 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 - [Export YouTube Comments to CSV for Sentiment Analysis (Python, pandas and VADER)](https://dev.to/frank0306_2838afa1791aac9/export-youtube-comments-to-csv-for-sentiment-analysis-python-pandas-and-vader-4kah)
 - [Google Trends Data for Keyword Research - Export Interest Over Time and Rising Queries to CSV and pandas](https://dev.to/frank0306_2838afa1791aac9/google-trends-data-for-keyword-research-export-interest-over-time-and-rising-queries-to-csv-and-2mi4)
 - [Find Emails, Phone Numbers and Social Links from a List of Company Websites (Lead List with Python)](https://dev.to/frank0306_2838afa1791aac9/find-emails-phone-numbers-and-social-links-from-a-list-of-company-websites-lead-list-with-python-57jm)
+- [NFL and NBA Injury Reports as Data, Updated Daily for Fantasy and Betting Models](https://dev.to/frank0306_2838afa1791aac9/nfl-and-nba-injury-reports-as-data-updated-daily-for-fantasy-and-betting-models-5dod)
 
 ## Questions and bugs
 
