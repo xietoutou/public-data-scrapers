@@ -38,6 +38,8 @@ python example.py
 | Search | One post | Post fields plus the publication's name and link and the keyword that found it |
 | Publications and rankings | One publication | Rank, category, name, link, custom domain, description, author, author bio, X/Twitter handle, creation date, paid plan benefits, subscriber count, followers, paid subscriber range, leaderboard rank |
 
+**Step-by-step tutorial:** [Track What the Top Substack Newsletters in Your Niche Publish (Posts, Paywall Share, Likes and Comments in pandas)](https://dev.to/frank0306_2838afa1791aac9/track-what-the-top-substack-newsletters-in-your-niche-publish-posts-paywall-share-likes-and-102i)
+
 ## Input examples
 
 Posts of two newsletters published since September, with full text:
