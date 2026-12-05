@@ -72,6 +72,7 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 | [SuccessFactors Jobs Scraper](successfactors-jobs-scraper/) | All Jobs from SAP Career Sites | $1.00 | [Run on Apify](https://apify.com/pipiagent/successfactors-jobs-scraper) |
 | [Rozee.pk Jobs Scraper](rozee-jobs-scraper/) | Pakistan Job Listings | $0.60 | [Run on Apify](https://apify.com/pipiagent/rozee-jobs-scraper) |
 | [EURAXESS Jobs Scraper](euraxess-jobs-scraper/) | Research Jobs, PhD & Postdoc Positions | $0.80 | [Run on Apify](https://apify.com/pipiagent/euraxess-jobs-scraper) |
+| [SmartRecruiters Jobs Scraper](smartrecruiters-jobs-scraper/) | All Jobs from Any Company | $1.00 | [Run on Apify](https://apify.com/pipiagent/smartrecruiters-jobs-scraper) |
 
 ## E-commerce and retail
 
