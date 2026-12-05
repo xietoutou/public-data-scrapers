@@ -1,0 +1,7 @@
+{
+    "careerPages": [
+        "https://drhorton.taleo.net/careersection/2/jobsearch.ftl",
+        "https://nato.taleo.net/careersection/2/jobsearch.ftl"
+    ],
+    "maxJobsPerCompany": 10
+}

@@ -68,6 +68,10 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 | [Hirist Jobs Scraper](hirist-jobs-scraper/) | IT & Tech Jobs India (hirist.tech) | $1.80 | [Run on Apify](https://apify.com/pipiagent/hirist-jobs-scraper) |
 | [IIMJobs Jobs Scraper](iimjobs-jobs-scraper/) | MBA, Finance & Management Jobs India | $1.20 | [Run on Apify](https://apify.com/pipiagent/iimjobs-jobs-scraper) |
 | [Instahyre Jobs Scraper](instahyre-jobs-scraper/) | India Tech, Sales & Operations Jobs | $1.00 | [Run on Apify](https://apify.com/pipiagent/instahyre-jobs-scraper) |
+| [Taleo Jobs Scraper](taleo-jobs-scraper/) | All Jobs from Any Oracle Taleo Career Site | $1.00 | [Run on Apify](https://apify.com/pipiagent/taleo-jobs-scraper) |
+| [SuccessFactors Jobs Scraper](successfactors-jobs-scraper/) | All Jobs from SAP Career Sites | $1.00 | [Run on Apify](https://apify.com/pipiagent/successfactors-jobs-scraper) |
+| [Rozee.pk Jobs Scraper](rozee-jobs-scraper/) | Pakistan Job Listings | $0.60 | [Run on Apify](https://apify.com/pipiagent/rozee-jobs-scraper) |
+| [EURAXESS Jobs Scraper](euraxess-jobs-scraper/) | Research Jobs, PhD & Postdoc Positions | $0.80 | [Run on Apify](https://apify.com/pipiagent/euraxess-jobs-scraper) |
 
 ## E-commerce and retail
 
@@ -141,6 +145,7 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 - [Find Emails, Phone Numbers and Social Links from a List of Company Websites (Lead List with Python)](https://dev.to/frank0306_2838afa1791aac9/find-emails-phone-numbers-and-social-links-from-a-list-of-company-websites-lead-list-with-python-57jm)
 - [NFL and NBA Injury Reports as Data, Updated Daily for Fantasy and Betting Models](https://dev.to/frank0306_2838afa1791aac9/nfl-and-nba-injury-reports-as-data-updated-daily-for-fantasy-and-betting-models-5dod)
 - [Track What the Top Substack Newsletters in Your Niche Publish (Posts, Paywall Share, Likes and Comments in pandas)](https://dev.to/frank0306_2838afa1791aac9/track-what-the-top-substack-newsletters-in-your-niche-publish-posts-paywall-share-likes-and-102i)
+- [Competitor Ad Research with the Google Ads Transparency Center - Export a Competitor's Google Ads to CSV and pandas](https://dev.to/frank0306_2838afa1791aac9/competitor-ad-research-with-the-google-ads-transparency-center-export-a-competitors-google-ads-4kop)
 
 ## Questions and bugs
 

@@ -29,6 +29,8 @@ python example.py
 | **Ads + text ad copy** | One ad | Headline, display URL and description of text ads that Google stores as text |
 | **Advertisers** | One advertiser | Name, advertiser ID, country, number of ads, verified status |
 
+**Step-by-step tutorial:** [Competitor Ad Research with the Google Ads Transparency Center - Export a Competitor's Google Ads to CSV and pandas](https://dev.to/frank0306_2838afa1791aac9/competitor-ad-research-with-the-google-ads-transparency-center-export-a-competitors-google-ads-4kop)
+
 ## Input examples
 
 The latest 200 ads of a domain:
