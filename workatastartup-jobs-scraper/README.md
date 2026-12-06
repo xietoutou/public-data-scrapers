@@ -36,6 +36,8 @@ python example.py
 | Company | `companyName`, `companySlug`, `companyBatch`, `companyOneLiner`, `companyDescription`, `companyTeamSize`, `companyFoundedYear`, `companyLocation`, `companyCountry`, `companyTags`, `companyStatus` |
 | Description | `description`, `descriptionHtml`, `interviewProcess` (only with **Include full description** on) |
 
+**Step-by-step tutorial:** [Find YC Startups That Are Hiring - Export Salary, Equity and Visa Policy to CSV with Python](https://dev.to/frank0306_2838afa1791aac9/find-yc-startups-that-are-hiring-export-salary-equity-and-visa-policy-to-csv-with-python-5age)
+
 ## Input examples
 
 Design jobs at any YC startup:

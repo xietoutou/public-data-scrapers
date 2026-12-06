@@ -52,6 +52,12 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 | [ESPN Scraper](espn-scraper/) | NBA & NFL Box Scores, Player Stats & Standings | $1.00 | [Run on Apify](https://apify.com/pipiagent/espn-scraper) |
 | [Sports Injury Reports](sports-injury-reports/) | NFL, NBA, MLB, NHL Injury Status | $0.50 | [Run on Apify](https://apify.com/pipiagent/sports-injury-reports) |
 
+## Music
+
+| Scraper | What you get | Price per 1,000 results | Store |
+|---|---|---|---|
+| [Billboard Charts Scraper](billboard-charts-scraper/) | Hot 100, Billboard 200 & History | $0.50 | [Run on Apify](https://apify.com/pipiagent/billboard-charts-scraper) |
+
 ## Jobs
 
 | Scraper | What you get | Price per 1,000 results | Store |
@@ -73,6 +79,9 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 | [Rozee.pk Jobs Scraper](rozee-jobs-scraper/) | Pakistan Job Listings | $0.60 | [Run on Apify](https://apify.com/pipiagent/rozee-jobs-scraper) |
 | [EURAXESS Jobs Scraper](euraxess-jobs-scraper/) | Research Jobs, PhD & Postdoc Positions | $0.80 | [Run on Apify](https://apify.com/pipiagent/euraxess-jobs-scraper) |
 | [SmartRecruiters Jobs Scraper](smartrecruiters-jobs-scraper/) | All Jobs from Any Company | $1.00 | [Run on Apify](https://apify.com/pipiagent/smartrecruiters-jobs-scraper) |
+| [Workable Jobs Scraper](workable-jobs-scraper/) | All Jobs from apply.workable.com | $1.00 | [Run on Apify](https://apify.com/pipiagent/workable-jobs-scraper) |
+| [Personio Jobs Scraper](personio-jobs-scraper/) | All Jobs from jobs.personio.de | $1.00 | [Run on Apify](https://apify.com/pipiagent/personio-jobs-scraper) |
+| [Teamtailor Jobs Scraper](teamtailor-jobs-scraper/) | All Jobs from Teamtailor Career Sites | $1.00 | [Run on Apify](https://apify.com/pipiagent/teamtailor-jobs-scraper) |
 
 ## E-commerce and retail
 
@@ -147,6 +156,7 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 - [NFL and NBA Injury Reports as Data, Updated Daily for Fantasy and Betting Models](https://dev.to/frank0306_2838afa1791aac9/nfl-and-nba-injury-reports-as-data-updated-daily-for-fantasy-and-betting-models-5dod)
 - [Track What the Top Substack Newsletters in Your Niche Publish (Posts, Paywall Share, Likes and Comments in pandas)](https://dev.to/frank0306_2838afa1791aac9/track-what-the-top-substack-newsletters-in-your-niche-publish-posts-paywall-share-likes-and-102i)
 - [Competitor Ad Research with the Google Ads Transparency Center - Export a Competitor's Google Ads to CSV and pandas](https://dev.to/frank0306_2838afa1791aac9/competitor-ad-research-with-the-google-ads-transparency-center-export-a-competitors-google-ads-4kop)
+- [Find YC Startups That Are Hiring - Export Salary, Equity and Visa Policy to CSV with Python](https://dev.to/frank0306_2838afa1791aac9/find-yc-startups-that-are-hiring-export-salary-equity-and-visa-policy-to-csv-with-python-5age)
 
 ## Questions and bugs
 
