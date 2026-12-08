@@ -39,6 +39,8 @@ python example.py
 
 "With details" means you turn on **Open each solicitation page**.
 
+**Step-by-step tutorial:** [Track US Government Bids and RFPs for Your Trade - A Daily Bid List from BidNet Direct with Python](https://dev.to/frank0306_2838afa1791aac9/track-us-government-bids-and-rfps-for-your-trade-a-daily-bid-list-from-bidnet-direct-with-python-oki)
+
 ## Input examples
 
 The newest open bids on the whole site:

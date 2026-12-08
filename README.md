@@ -82,6 +82,7 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 | [Workable Jobs Scraper](workable-jobs-scraper/) | All Jobs from apply.workable.com | $1.00 | [Run on Apify](https://apify.com/pipiagent/workable-jobs-scraper) |
 | [Personio Jobs Scraper](personio-jobs-scraper/) | All Jobs from jobs.personio.de | $1.00 | [Run on Apify](https://apify.com/pipiagent/personio-jobs-scraper) |
 | [Teamtailor Jobs Scraper](teamtailor-jobs-scraper/) | All Jobs from Teamtailor Career Sites | $1.00 | [Run on Apify](https://apify.com/pipiagent/teamtailor-jobs-scraper) |
+| [jobs.ac.uk Scraper](jobs-ac-uk-scraper/) | UK Academic, University & PhD Jobs | $0.50 | [Run on Apify](https://apify.com/pipiagent/jobs-ac-uk-scraper) |
 
 ## E-commerce and retail
 
@@ -157,6 +158,7 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 - [Track What the Top Substack Newsletters in Your Niche Publish (Posts, Paywall Share, Likes and Comments in pandas)](https://dev.to/frank0306_2838afa1791aac9/track-what-the-top-substack-newsletters-in-your-niche-publish-posts-paywall-share-likes-and-102i)
 - [Competitor Ad Research with the Google Ads Transparency Center - Export a Competitor's Google Ads to CSV and pandas](https://dev.to/frank0306_2838afa1791aac9/competitor-ad-research-with-the-google-ads-transparency-center-export-a-competitors-google-ads-4kop)
 - [Find YC Startups That Are Hiring - Export Salary, Equity and Visa Policy to CSV with Python](https://dev.to/frank0306_2838afa1791aac9/find-yc-startups-that-are-hiring-export-salary-equity-and-visa-policy-to-csv-with-python-5age)
+- [Track US Government Bids and RFPs for Your Trade - A Daily Bid List from BidNet Direct with Python](https://dev.to/frank0306_2838afa1791aac9/track-us-government-bids-and-rfps-for-your-trade-a-daily-bid-list-from-bidnet-direct-with-python-oki)
 
 ## Questions and bugs
 
