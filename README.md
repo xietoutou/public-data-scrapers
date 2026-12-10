@@ -109,6 +109,7 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 | Scraper | What you get | Price per 1,000 results | Store |
 |---|---|---|---|
 | [BidNet Direct Scraper](bidnet-direct-scraper/) | US Government Bids, RFPs & RFQs | $3.00 | [Run on Apify](https://apify.com/pipiagent/bidnet-direct-scraper) |
+| [GeBIZ Tenders Scraper](gebiz-tenders-scraper/) | Singapore Government Procurement | $1.00 | [Run on Apify](https://apify.com/pipiagent/gebiz-tenders-scraper) |
 | [CENDOJ Scraper](cendoj-scraper/) | Spanish Case Law (Jurisprudencia) Search | $0.60 | [Run on Apify](https://apify.com/pipiagent/cendoj-scraper) |
 | [Handelsregister Scraper](handelsregister-scraper/) | German Company Register Search | $4.00 | [Run on Apify](https://apify.com/pipiagent/handelsregister-scraper) |
 
