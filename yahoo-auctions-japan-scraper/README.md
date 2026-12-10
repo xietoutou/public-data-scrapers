@@ -33,6 +33,8 @@ Turn on **Include item details** in Search, Category or Sold mode to add the ite
 
 All prices are in Japanese yen (JPY) and include tax, as Yahoo shows them. All times are in UTC (ISO 8601).
 
+**Step-by-step tutorial:** [What Do Things Really Sell For on Yahoo Auctions Japan? Sold Prices into pandas for Resellers and Collectors](https://dev.to/frank0306_2838afa1791aac9/what-do-things-really-sell-for-on-yahoo-auctions-japan-sold-prices-into-pandas-for-resellers-and-1eg8)
+
 ## Input examples
 
 Search buy-it-now listings between 3,000 and 20,000 yen in new condition:

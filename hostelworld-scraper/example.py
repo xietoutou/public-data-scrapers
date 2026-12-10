@@ -1,6 +1,6 @@
-"""NewHomeSource Scraper: run it from Python and save the results to a CSV file.
+"""Hostelworld Scraper: run it from Python and save the results to a CSV file.
 
-Store page: https://apify.com/pipiagent/newhomesource-scraper
+Store page: https://apify.com/pipiagent/hostelworld-scraper
 Setup: pip install apify-client
        set APIFY_TOKEN to your API token from https://console.apify.com/settings/integrations
 Run:   python example.py [input.json]
@@ -11,7 +11,7 @@ import sys
 
 from apify_client import ApifyClient
 
-ACTOR = 'pipiagent/newhomesource-scraper'
+ACTOR = 'pipiagent/hostelworld-scraper'
 
 
 def main():
@@ -27,9 +27,9 @@ def main():
     if items:
         print(json.dumps(items[0], indent=2, ensure_ascii=False)[:1500])
     # The BOM lets Excel open the file with the right encoding.
-    with open('newhomesource-scraper.csv', 'wb') as f:
+    with open('hostelworld-scraper.csv', 'wb') as f:
         f.write(dataset.get_items_as_bytes(item_format='csv', clean=True, bom=True))
-    print('Saved newhomesource-scraper.csv')
+    print('Saved hostelworld-scraper.csv')
 
 
 if __name__ == '__main__':

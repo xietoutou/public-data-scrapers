@@ -58,6 +58,13 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 |---|---|---|---|
 | [Billboard Charts Scraper](billboard-charts-scraper/) | Hot 100, Billboard 200 & History | $0.50 | [Run on Apify](https://apify.com/pipiagent/billboard-charts-scraper) |
 
+## Events and travel
+
+| Scraper | What you get | Price per 1,000 results | Store |
+|---|---|---|---|
+| [AllEvents Scraper](allevents-scraper/) | City Events, Dates, Venues & Ticket Prices | $0.60 | [Run on Apify](https://apify.com/pipiagent/allevents-scraper) |
+| [Hostelworld Scraper](hostelworld-scraper/) | Hostels, Prices, Ratings & Reviews Count | $1.50 | [Run on Apify](https://apify.com/pipiagent/hostelworld-scraper) |
+
 ## Jobs
 
 | Scraper | What you get | Price per 1,000 results | Store |
@@ -83,6 +90,9 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 | [Personio Jobs Scraper](personio-jobs-scraper/) | All Jobs from jobs.personio.de | $1.00 | [Run on Apify](https://apify.com/pipiagent/personio-jobs-scraper) |
 | [Teamtailor Jobs Scraper](teamtailor-jobs-scraper/) | All Jobs from Teamtailor Career Sites | $1.00 | [Run on Apify](https://apify.com/pipiagent/teamtailor-jobs-scraper) |
 | [jobs.ac.uk Scraper](jobs-ac-uk-scraper/) | UK Academic, University & PhD Jobs | $0.50 | [Run on Apify](https://apify.com/pipiagent/jobs-ac-uk-scraper) |
+| [Recruitee Jobs Scraper](recruitee-jobs-scraper/) | All Jobs from Recruitee Career Sites | $1.00 | [Run on Apify](https://apify.com/pipiagent/recruitee-jobs-scraper) |
+| [BambooHR Jobs Scraper](bamboohr-jobs-scraper/) | All Jobs from BambooHR Career Pages | $1.00 | [Run on Apify](https://apify.com/pipiagent/bamboohr-jobs-scraper) |
+| [Impactpool Jobs Scraper](impactpool-jobs-scraper/) | UN, NGO & Development Jobs | $0.80 | [Run on Apify](https://apify.com/pipiagent/impactpool-jobs-scraper) |
 
 ## E-commerce and retail
 
@@ -93,12 +103,6 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 | [Alibaba Search Scraper](alibaba-search-scraper/) | Wholesale Products & China Suppliers | $1.50 | [Run on Apify](https://apify.com/pipiagent/alibaba-search-scraper) |
 | [Yahoo! Auctions Japan Scraper](yahoo-auctions-japan-scraper/) | Listings & Sold Prices | $1.20 | [Run on Apify](https://apify.com/pipiagent/yahoo-auctions-japan-scraper) |
 | [kaufDA Brochures Scraper](kaufda-brochures-scraper/) | German Prospekte & Weekly Offers | $1.00 | [Run on Apify](https://apify.com/pipiagent/kaufda-brochures-scraper) |
-
-## Real estate
-
-| Scraper | What you get | Price per 1,000 results | Store |
-|---|---|---|---|
-| [NewHomeSource Scraper](newhomesource-scraper/) | New Construction Homes & Builders | $1.00 | [Run on Apify](https://apify.com/pipiagent/newhomesource-scraper) |
 
 ## Government and legal
 
@@ -159,6 +163,7 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 - [Competitor Ad Research with the Google Ads Transparency Center - Export a Competitor's Google Ads to CSV and pandas](https://dev.to/frank0306_2838afa1791aac9/competitor-ad-research-with-the-google-ads-transparency-center-export-a-competitors-google-ads-4kop)
 - [Find YC Startups That Are Hiring - Export Salary, Equity and Visa Policy to CSV with Python](https://dev.to/frank0306_2838afa1791aac9/find-yc-startups-that-are-hiring-export-salary-equity-and-visa-policy-to-csv-with-python-5age)
 - [Track US Government Bids and RFPs for Your Trade - A Daily Bid List from BidNet Direct with Python](https://dev.to/frank0306_2838afa1791aac9/track-us-government-bids-and-rfps-for-your-trade-a-daily-bid-list-from-bidnet-direct-with-python-oki)
+- [What Do Things Really Sell For on Yahoo Auctions Japan? Sold Prices into pandas for Resellers and Collectors](https://dev.to/frank0306_2838afa1791aac9/what-do-things-really-sell-for-on-yahoo-auctions-japan-sold-prices-into-pandas-for-resellers-and-1eg8)
 
 ## Questions and bugs
 
