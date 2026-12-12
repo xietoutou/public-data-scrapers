@@ -45,6 +45,8 @@ python example.py
 
 The register types mean: **HRA** sole traders and partnerships (e.K., OHG, KG), **HRB** corporations (GmbH, AG, SE, UG), **GnR** cooperatives, **PR** partnerships of liberal professions, **VR** registered associations (e.V.), **GsR** registered civil-law partnerships (eGbR).
 
+**Step-by-step tutorial:** [Check German Companies Against the Official Handelsregister: Register Numbers for KYC and Supplier Lists in pandas](https://dev.to/frank0306_2838afa1791aac9/check-german-companies-against-the-official-handelsregister-register-numbers-for-kyc-and-supplier-5cco)
+
 ## Input examples
 
 Search for a company name:
