@@ -94,6 +94,7 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 | [BambooHR Jobs Scraper](bamboohr-jobs-scraper/) | All Jobs from BambooHR Career Pages | $1.00 | [Run on Apify](https://apify.com/pipiagent/bamboohr-jobs-scraper) |
 | [Impactpool Jobs Scraper](impactpool-jobs-scraper/) | UN, NGO & Development Jobs | $0.80 | [Run on Apify](https://apify.com/pipiagent/impactpool-jobs-scraper) |
 | [Talent.com Jobs Scraper](talent-com-jobs-scraper/) | Job Listings from 77 Countries | $0.90 | [Run on Apify](https://apify.com/pipiagent/talent-com-jobs-scraper) |
+| [eJobs.ro Jobs Scraper](ejobs-jobs-scraper/) | Romania Job Listings & Salaries | $0.90 | [Run on Apify](https://apify.com/pipiagent/ejobs-jobs-scraper) |
 
 ## E-commerce and retail
 
