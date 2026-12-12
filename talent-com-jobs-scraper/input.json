@@ -1,0 +1,11 @@
+{
+    "keywords": [
+        "python"
+    ],
+    "country": "gb",
+    "locations": [
+        "London"
+    ],
+    "includeDetails": true,
+    "maxItems": 100
+}
