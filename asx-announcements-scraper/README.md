@@ -30,6 +30,8 @@ python example.py
 | Announcements with "Read the PDF" | One announcement | Everything above plus page count, and the PDF text if you choose it |
 | Company profiles | One company | Description, sector, listing date, website, address, share registry, directors and secretaries, indices, last price, market cap, 52-week range, P/E, EPS, dividend yield, franking |
 
+**Step-by-step tutorial:** [Track ASX Company Announcements in pandas: Price-Sensitive Filings, Results Days and PDF Links](https://dev.to/frank0306_2838afa1791aac9/track-asx-company-announcements-in-pandas-price-sensitive-filings-results-days-and-pdf-links-4f0c)
+
 ## Input examples
 
 The latest announcements from all ASX companies:
