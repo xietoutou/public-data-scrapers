@@ -40,6 +40,8 @@ python example.py
 
 The **List all charts** mode returns every chart in the billboard.com chart menu with its name, slug, menu group (for example "Country" or "Hits of the World") and link.
 
+**Step-by-step tutorial:** [Billboard Hot 100 and Billboard 200 Chart Data in Python - Any Week Back to 1958, Straight into pandas](https://dev.to/frank0306_2838afa1791aac9/billboard-hot-100-and-billboard-200-chart-data-in-python-any-week-back-to-1958-straight-into-1f3f)
+
 ## Input examples
 
 This week's Billboard Hot 100 (the default):

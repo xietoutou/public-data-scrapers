@@ -169,6 +169,7 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 - [What Do Things Really Sell For on Yahoo Auctions Japan? Sold Prices into pandas for Resellers and Collectors](https://dev.to/frank0306_2838afa1791aac9/what-do-things-really-sell-for-on-yahoo-auctions-japan-sold-prices-into-pandas-for-resellers-and-1eg8)
 - [Check German Companies Against the Official Handelsregister: Register Numbers for KYC and Supplier Lists in pandas](https://dev.to/frank0306_2838afa1791aac9/check-german-companies-against-the-official-handelsregister-register-numbers-for-kyc-and-supplier-5cco)
 - [Track ASX Company Announcements in pandas: Price-Sensitive Filings, Results Days and PDF Links](https://dev.to/frank0306_2838afa1791aac9/track-asx-company-announcements-in-pandas-price-sensitive-filings-results-days-and-pdf-links-4f0c)
+- [Billboard Hot 100 and Billboard 200 Chart Data in Python - Any Week Back to 1958, Straight into pandas](https://dev.to/frank0306_2838afa1791aac9/billboard-hot-100-and-billboard-200-chart-data-in-python-any-week-back-to-1958-straight-into-1f3f)
 
 ## Questions and bugs
 
