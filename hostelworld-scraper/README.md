@@ -34,6 +34,8 @@ python example.py
 | Photos | Main photo link plus up to 4 photo links and the total photo count |
 | With details on | Full address, description, directions, facilities, check-in and check-out times, free cancellation days, policies, payment methods |
 
+**Step-by-step tutorial:** [Compare Hostel Prices and Ratings Across a City with Python - Hostelworld Data for Budget Travel Planning](https://dev.to/frank0306_2838afa1791aac9/compare-hostel-prices-and-ratings-across-a-city-with-python-hostelworld-data-for-budget-travel-id2)
+
 ## Input examples
 
 The first 50 properties in Berlin:

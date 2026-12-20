@@ -37,6 +37,8 @@ Phone numbers and websites are also read from the `contact:phone`, `contact:webs
 
 **Categories you can pick:** restaurant, fast food, cafe, bar or pub, nightclub, bakery, hotel or lodging, supermarket or grocery, clothing store, shop (any kind), pharmacy, dentist, doctor or clinic, hospital, veterinarian, school or kindergarten, university or college, gym, hairdresser or beauty salon, car repair, car dealer, bank, ATM, fuel station, EV charging station, parking, office (any kind), lawyer, real estate agent, craft and trades, tourist attraction, museum or gallery, place of worship, post office, police and park. Anything else can be searched with a custom OpenStreetMap tag such as `shop=bicycle`.
 
+**Step-by-step tutorial:** [Find Local Businesses With No Website Listed in OpenStreetMap - A Python Lead List for Web Designers](https://dev.to/frank0306_2838afa1791aac9/find-local-businesses-with-no-website-listed-in-openstreetmap-a-python-lead-list-for-web-designers-52lp)
+
 ## Input examples
 
 Cafes in one district (the default input):

@@ -170,6 +170,8 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 - [Check German Companies Against the Official Handelsregister: Register Numbers for KYC and Supplier Lists in pandas](https://dev.to/frank0306_2838afa1791aac9/check-german-companies-against-the-official-handelsregister-register-numbers-for-kyc-and-supplier-5cco)
 - [Track ASX Company Announcements in pandas: Price-Sensitive Filings, Results Days and PDF Links](https://dev.to/frank0306_2838afa1791aac9/track-asx-company-announcements-in-pandas-price-sensitive-filings-results-days-and-pdf-links-4f0c)
 - [Billboard Hot 100 and Billboard 200 Chart Data in Python - Any Week Back to 1958, Straight into pandas](https://dev.to/frank0306_2838afa1791aac9/billboard-hot-100-and-billboard-200-chart-data-in-python-any-week-back-to-1958-straight-into-1f3f)
+- [Compare Hostel Prices and Ratings Across a City with Python - Hostelworld Data for Budget Travel Planning](https://dev.to/frank0306_2838afa1791aac9/compare-hostel-prices-and-ratings-across-a-city-with-python-hostelworld-data-for-budget-travel-id2)
+- [Find Local Businesses With No Website Listed in OpenStreetMap - A Python Lead List for Web Designers](https://dev.to/frank0306_2838afa1791aac9/find-local-businesses-with-no-website-listed-in-openstreetmap-a-python-lead-list-for-web-designers-52lp)
 
 ## Questions and bugs
 
