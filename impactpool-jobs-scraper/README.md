@@ -51,6 +51,8 @@ python example.py
 
 Fields that a job does not have are `null` or an empty list, so every record has the same columns.
 
+**Step-by-step tutorial:** [Track United Nations and NGO Job Openings in Python - Impactpool Listings by Agency, Duty Station and Grade](https://dev.to/frank0306_2838afa1791aac9/track-united-nations-and-ngo-job-openings-in-python-impactpool-listings-by-agency-duty-station-11i3)
+
 ## Input examples
 
 20 jobs that match "data", with deadlines and full adverts:

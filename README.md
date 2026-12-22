@@ -172,6 +172,7 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 - [Billboard Hot 100 and Billboard 200 Chart Data in Python - Any Week Back to 1958, Straight into pandas](https://dev.to/frank0306_2838afa1791aac9/billboard-hot-100-and-billboard-200-chart-data-in-python-any-week-back-to-1958-straight-into-1f3f)
 - [Compare Hostel Prices and Ratings Across a City with Python - Hostelworld Data for Budget Travel Planning](https://dev.to/frank0306_2838afa1791aac9/compare-hostel-prices-and-ratings-across-a-city-with-python-hostelworld-data-for-budget-travel-id2)
 - [Find Local Businesses With No Website Listed in OpenStreetMap - A Python Lead List for Web Designers](https://dev.to/frank0306_2838afa1791aac9/find-local-businesses-with-no-website-listed-in-openstreetmap-a-python-lead-list-for-web-designers-52lp)
+- [Track United Nations and NGO Job Openings in Python - Impactpool Listings by Agency, Duty Station and Grade](https://dev.to/frank0306_2838afa1791aac9/track-united-nations-and-ngo-job-openings-in-python-impactpool-listings-by-agency-duty-station-11i3)
 
 ## Questions and bugs
 

@@ -98,7 +98,7 @@ Set a maximum charge per run in the run options and the Actor stops when it is r
 - **"Available" is a strong hint, not a guarantee.** It means the registry has no record of the name. Premium, reserved or blocked names can still be impossible to register or cost more, and someone can register the name after the check. Always confirm at a registrar before you buy.
 - **Not every country domain has a free public data source.** For extensions such as .es, .pt, .nz, .hk, .gr, .vn, .za and .cl, a domain is marked `registered` when it has name servers in DNS, and otherwise `unknown`, with the reason in `checkNote`. In a test of 192 domains across 45 extensions, 4 stayed unknown.
 - **Some registries publish very little.** .de shows no dates and no registrar; .nl, .at and .be show no expiry date.
-- **Owner data is usually hidden** since the GDPR. Names, emails and phone numbers are never collected.
+- **Owner data is usually hidden** since the GDPR. Only the registrant organization field is kept, exactly as the registry publishes it (a privacy service, a company, and occasionally a name an individual typed there); personal names, emails and phone numbers of contacts are never collected.
 - **WHOIS countries are slower.** WHOIS servers are asked about one domain per second, so 1,000 .ru domains take about 20 minutes.
 
 ---
