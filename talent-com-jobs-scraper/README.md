@@ -47,6 +47,8 @@ python example.py
 
 Fields that a job does not have are `null` or an empty list, so every record has the same columns. Text stays in the language of the job ad.
 
+**Step-by-step tutorial:** [Salary Benchmarks from Real Job Ads - Export Talent.com Listings from 77 Countries to pandas](https://dev.to/frank0306_2838afa1791aac9/salary-benchmarks-from-real-job-ads-export-talentcom-listings-from-77-countries-to-pandas-3bpo)
+
 ## Input examples
 
 Python jobs in London with full descriptions:
