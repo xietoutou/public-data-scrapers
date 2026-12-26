@@ -173,6 +173,7 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 - [Find Local Businesses With No Website Listed in OpenStreetMap - A Python Lead List for Web Designers](https://dev.to/frank0306_2838afa1791aac9/find-local-businesses-with-no-website-listed-in-openstreetmap-a-python-lead-list-for-web-designers-52lp)
 - [Track United Nations and NGO Job Openings in Python - Impactpool Listings by Agency, Duty Station and Grade](https://dev.to/frank0306_2838afa1791aac9/track-united-nations-and-ngo-job-openings-in-python-impactpool-listings-by-agency-duty-station-11i3)
 - [Salary Benchmarks from Real Job Ads - Export Talent.com Listings from 77 Countries to pandas](https://dev.to/frank0306_2838afa1791aac9/salary-benchmarks-from-real-job-ads-export-talentcom-listings-from-77-countries-to-pandas-3bpo)
+- [Who Wins Singapore Government Contracts? GeBIZ Tenders and Awards into pandas with Python](https://dev.to/frank0306_2838afa1791aac9/who-wins-singapore-government-contracts-gebiz-tenders-and-awards-into-pandas-with-python-1gk5)
 
 ## Questions and bugs
 

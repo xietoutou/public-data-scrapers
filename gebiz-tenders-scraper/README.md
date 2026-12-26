@@ -49,6 +49,8 @@ python example.py
 
 "Listing" fields come with every result. "Details" fields are added when **Include details from each opportunity page** is on.
 
+**Step-by-step tutorial:** [Who Wins Singapore Government Contracts? GeBIZ Tenders and Awards into pandas with Python](https://dev.to/frank0306_2838afa1791aac9/who-wins-singapore-government-contracts-gebiz-tenders-and-awards-into-pandas-with-python-1gk5)
+
 ## Input examples
 
 All open opportunities published in the last 7 days:
