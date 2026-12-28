@@ -174,6 +174,7 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 - [Track United Nations and NGO Job Openings in Python - Impactpool Listings by Agency, Duty Station and Grade](https://dev.to/frank0306_2838afa1791aac9/track-united-nations-and-ngo-job-openings-in-python-impactpool-listings-by-agency-duty-station-11i3)
 - [Salary Benchmarks from Real Job Ads - Export Talent.com Listings from 77 Countries to pandas](https://dev.to/frank0306_2838afa1791aac9/salary-benchmarks-from-real-job-ads-export-talentcom-listings-from-77-countries-to-pandas-3bpo)
 - [Who Wins Singapore Government Contracts? GeBIZ Tenders and Awards into pandas with Python](https://dev.to/frank0306_2838afa1791aac9/who-wins-singapore-government-contracts-gebiz-tenders-and-awards-into-pandas-with-python-1gk5)
+- [Check Which .com, .io and .ai Domains Are Free for a List of Name Ideas with Python](https://dev.to/frank0306_2838afa1791aac9/check-which-com-io-and-ai-domains-are-free-for-a-list-of-name-ideas-with-python-3l5n)
 
 ## Questions and bugs
 

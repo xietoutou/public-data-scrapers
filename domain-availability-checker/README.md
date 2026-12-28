@@ -11,6 +11,8 @@ Use it to brainstorm brand names across many extensions, to find names that are 
 - **No API key, no login, no proxy.**
 - **Low price.** $2 per 1,000 domains. Invalid inputs are free.
 
+**Step-by-step tutorial:** [Check Which .com, .io and .ai Domains Are Free for a List of Name Ideas with Python](https://dev.to/frank0306_2838afa1791aac9/check-which-com-io-and-ai-domains-are-free-for-a-list-of-name-ideas-with-python-3l5n)
+
 **Run it online, without code:** [Domain Availability Checker - Bulk Domain Name Checker](https://apify.com/pipiagent/domain-availability-checker) on Apify (free plan available).
 
 ## Run it from Python
