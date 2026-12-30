@@ -34,6 +34,8 @@ python example.py
 
 Every result has a `type` field (`brochure` or `offer`), the `sourceUrl` of the kaufDA page it came from and `scrapedAt`. All times are ISO 8601 in UTC.
 
+**Step-by-step tutorial:** [Compare Weekly Supermarket Offers in a German City with Python - kaufDA Prospekt Data for Butter and Coffee Prices](https://dev.to/frank0306_2838afa1791aac9/compare-weekly-supermarket-offers-in-a-german-city-with-python-kaufda-prospekt-data-for-butter-4mf8)
+
 ## Input examples
 
 All current brochures in Berlin:
