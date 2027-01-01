@@ -10,6 +10,8 @@ Use it for keyword and SEO research, to see who ranks for a topic, to find creat
 - **No API key, no login and no proxy setup.**
 - **Low price.** $1 per 1,000 videos.
 
+**Step-by-step tutorial:** [YouTube Keyword Research with Python - Who Ranks for a Search Term, How Old the Videos Are and Where the Gaps Are](https://dev.to/frank0306_2838afa1791aac9/youtube-keyword-research-with-python-who-ranks-for-a-search-term-how-old-the-videos-are-and-49m4)
+
 **Run it online, without code:** [YouTube Search Scraper - Video Search Results by Keyword](https://apify.com/pipiagent/youtube-search-scraper) on Apify (free plan available).
 
 ## Run it from Python

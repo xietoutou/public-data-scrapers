@@ -176,6 +176,7 @@ Prefer clicking? Every scraper also runs from its Store page with a form, no cod
 - [Who Wins Singapore Government Contracts? GeBIZ Tenders and Awards into pandas with Python](https://dev.to/frank0306_2838afa1791aac9/who-wins-singapore-government-contracts-gebiz-tenders-and-awards-into-pandas-with-python-1gk5)
 - [Check Which .com, .io and .ai Domains Are Free for a List of Name Ideas with Python](https://dev.to/frank0306_2838afa1791aac9/check-which-com-io-and-ai-domains-are-free-for-a-list-of-name-ideas-with-python-3l5n)
 - [Compare Weekly Supermarket Offers in a German City with Python - kaufDA Prospekt Data for Butter and Coffee Prices](https://dev.to/frank0306_2838afa1791aac9/compare-weekly-supermarket-offers-in-a-german-city-with-python-kaufda-prospekt-data-for-butter-4mf8)
+- [YouTube Keyword Research with Python - Who Ranks for a Search Term, How Old the Videos Are and Where the Gaps Are](https://dev.to/frank0306_2838afa1791aac9/youtube-keyword-research-with-python-who-ranks-for-a-search-term-how-old-the-videos-are-and-49m4)
 
 ## Questions and bugs
 

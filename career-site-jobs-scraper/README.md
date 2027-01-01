@@ -1,8 +1,8 @@
 # Career Site Jobs Scraper
 
-Get every open job straight from a company's own career site. Paste the job page of the companies you care about and get one clean list of jobs, whether the company uses Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, Recruitee, Personio, Teamtailor, BambooHR, Oracle Taleo or SAP SuccessFactors. Use it for recruiting and sourcing, sales prospecting (a company that hires is a company that buys), competitor tracking, salary research, job boards and labour market research.
+Get every open job straight from a company's own career site. Paste the job page of the companies you care about and get one clean list of jobs, whether the company uses Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, Recruitee, Personio, Teamtailor, BambooHR, Oracle Taleo, Oracle Recruiting Cloud, ADP Workforce Now or SAP SuccessFactors. Use it for recruiting and sourcing, sales prospecting (a company that hires is a company that buys), competitor tracking, salary research, job boards and labour market research.
 
-- **12 applicant tracking systems in one Actor.** Mix Greenhouse, Lever, Workday, Taleo, SuccessFactors and the others in one run. The Actor recognises the system from the URL.
+- **14 applicant tracking systems in one Actor.** Mix Greenhouse, Lever, Workday, Taleo, SuccessFactors, Oracle Recruiting Cloud, ADP and the others in one run. The Actor recognises the system from the URL.
 - **One format for all of them.** Title, department, location, country, remote or hybrid, employment type, salary range, posting date, apply link and description always have the same field names.
 - **Fresh data from the source.** Jobs come from the official public job board of each company, the same place the company's careers page reads them from. No aggregator delay, no expired reposts.
 - **Big employers work too.** Workday career sites show at most 2,000 jobs per search. The Actor splits large boards into smaller groups so you get all of them (tested with 2,683 NVIDIA jobs).
@@ -56,6 +56,8 @@ One result is one job posting.
 | BambooHR | yes | yes | yes | as text, when published | with descriptions on |
 | Taleo | when shown, with descriptions on | from location text | from text only | when shown | yes, on most career sections |
 | SuccessFactors | when shown | yes | from text only | rarely | yes, except on sites that publish only a job feed |
+| Oracle Recruiting Cloud | yes (category with descriptions on) | yes | when set | when published, with descriptions on | yes |
+| ADP Workforce Now | job class, when set | from location text | from text only | when published | yes |
 
 **Step-by-step tutorial:** [Which Companies Are Hiring Data Engineers? Track Job Openings on Greenhouse, Lever, Ashby and Workday Career Sites with Python](https://dev.to/frank0306_2838afa1791aac9/which-companies-are-hiring-data-engineers-track-job-openings-on-greenhouse-lever-ashby-and-3521)
 
@@ -100,6 +102,19 @@ Big employers on Taleo and SuccessFactors, 10 newest jobs each:
         "https://careers.who.int/careersection/ex/jobsearch.ftl",
         "https://jobs.zf.com",
         "https://jobs.scotiabank.com"
+    ],
+    "maxJobsPerCompany": 10
+}
+```
+
+Companies on Oracle Recruiting Cloud and ADP Workforce Now, 10 newest jobs each:
+
+```json
+{
+    "careerPages": [
+        "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs",
+        "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/requisitions",
+        "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=89da4960-4d45-4b46-b7aa-5959c5f71827&ccId=19000101_000001&lang=en_US"
     ],
     "maxJobsPerCompany": 10
 }
@@ -216,18 +231,20 @@ Set a maximum charge per run in the run options and the Actor stops when it is r
 ## Limits you should know
 
 - **You choose the companies.** This Actor reads the job boards you give it. It does not search all companies on the internet. To track a market, build a list of company job pages once and run it on a schedule.
-- **Big boards take minutes, not seconds.** Small and mid-size boards finish in a few seconds. In our tests all 2,683 NVIDIA jobs on Workday took about 3 minutes without descriptions and about 11 minutes with descriptions, and a Lever board with 4,100 jobs took about 5 minutes, because these job boards answer slowly for large lists. Workday needs one extra request per job for the description, the exact posting date, the country and the workplace type, so turn off **Include job description** when you only need the list. Without descriptions, Workday jobs have only an approximate posting date ("posted 3 days ago"). SmartRecruiters, BambooHR, Taleo and most SuccessFactors sites also need one extra request per job for descriptions. Taleo and SuccessFactors sites are read more gently (about 3 to 4 requests per second per company), so 500 jobs with descriptions take about 3 to 4 minutes there.
+- **Big boards take minutes, not seconds.** Small and mid-size boards finish in a few seconds. In our tests all 2,683 NVIDIA jobs on Workday took about 3 minutes without descriptions and about 11 minutes with descriptions, and a Lever board with 4,100 jobs took about 5 minutes, because these job boards answer slowly for large lists. Workday needs one extra request per job for the description, the exact posting date, the country and the workplace type, so turn off **Include job description** when you only need the list. Without descriptions, Workday jobs have only an approximate posting date ("posted 3 days ago"). SmartRecruiters, BambooHR, Taleo, Oracle Recruiting Cloud, ADP and most SuccessFactors sites also need one extra request per job for descriptions. Taleo and SuccessFactors sites are read more gently (about 3 to 4 requests per second per company), so 500 jobs with descriptions take about 3 to 4 minutes there.
 - **Do not run many copies against the same Workday site at once.** Workday slows down when it gets many requests from parallel runs. One run per company is fastest.
 - **Workday boards over 2,000 jobs.** Workday shows at most 2,000 jobs per search. The Actor splits the list by job category or location to get the rest. A job that has no category at all can be missed in that case.
 - **Company name.** Lever, BambooHR and Workday do not publish a clean company name, so it is built from the URL (for example "Nvidia" from `nvidia.wd5.myworkdayjobs.com`). Personio shows the legal entity (for example "tado GmbH"). Taleo and SuccessFactors use the name on the page when there is one ("D.R. Horton", "ZF Group"), otherwise the host ("Chicago" from `chicago.taleo.net`, "Scotiabank" from `jobs.scotiabank.com`).
 - **Taleo.** Taleo Enterprise career sections are supported (`company.taleo.net/careersection/...` and the same pages on a company domain). One line reads one career section; when the URL has no section, section `2` is used. Some older career sections publish only a site map with job numbers, so every job page has to be loaded (also with descriptions off), the order is by job number instead of posting date, and some of them show no location. Department, organization and schedule come from the job page, so on modern career sections they need descriptions on. Taleo Business Edition (`*.tbe.taleo.net`) is a different system and is not supported.
+- **Oracle Recruiting Cloud.** Career sites on Oracle Fusion Cloud HCM (`company.fa.region.oraclecloud.com/hcmUI/CandidateExperience/...`) are supported, also on a company's own domain. One line reads one career site (the part after `/sites/`). The job list comes 100 jobs per request, so 6,000 jobs without descriptions take about 2 minutes; with descriptions it is about 4 jobs per second. Category, salary text and the exact posting time come with the descriptions. The company name is the career site name that the company set (for example "JPMC" or "Oracle"), which is sometimes not the full company name.
+- **ADP Workforce Now.** Career centers on `workforcenow.adp.com/...recruitment.html?cid=...` are supported. ADP Recruiting Management (`recruiting.adp.com`) and `myjobs.adp.com` are different systems and are not supported. ADP does not publish the company name, so `company` is empty unless you pasted the company's own careers page that links to ADP; `companySlug` holds the ADP company id. Some companies leave the pay type on "Annually" for hourly rates, so ranges below 500 are marked as hourly. Copy the whole link with `ccId=`: some companies have several career centers, and without the right `ccId` ADP returns an empty list.
 - **SuccessFactors.** Career Site Builder sites (usually `jobs.company.com` or `careers.company.com`) are supported. The robots.txt of each site is checked and disallowed paths are never requested. Sites with a job search list give the newest jobs first with posting dates. Newer sites that load the list with scripts are read from their public job feed, which has no posting dates (for example Deloitte Canada), or from their site map plus each job page (for example Vestas); there **Max jobs per company** returns jobs in feed order, not the newest. The old portals on `careerN.successfactors.com` forbid automated access in robots.txt and are skipped. Sites that show a bot check to every automated visitor (for example jobs.sap.com) cannot be read.
 - **Country and remote flag are sometimes worked out from text.** When a job board gives only a location like "San Francisco, CA" or "Remote - Germany", the country and remote flag are derived from that text. This is right in most cases but not always, for example "Remote - EMEA" has no single country and stays empty.
 - **Salary only when published.** Many companies do not publish pay. Greenhouse pay ranges do not say per year or per hour, so ranges below 500 are marked as hourly and the rest as yearly.
 - **Posted within (days) skips jobs without a date.** BambooHR dates need descriptions turned on; the Actor loads them automatically when you use this filter.
 - **Careers page detection is best effort.** It works when the company's page links to or embeds a supported job board in its HTML (Figma, Notion, Linear and Cursor worked in our tests). Pages that load jobs only with JavaScript, or that block automated visits, are not detected. Paste the job board URL in that case.
 - **SmartRecruiters company ids.** SmartRecruiters returns an empty list instead of an error for a company id that does not exist, so a typo looks like "no open jobs". Check the id in the URL of the company's SmartRecruiters page.
-- **Other systems.** iCIMS, Jobvite, Taleo Business Edition, Oracle Recruiting Cloud and custom-built career sites are not supported.
+- **Other systems.** iCIMS, Jobvite, Taleo Business Edition, ADP Recruiting Management and custom-built career sites are not supported.
 
 ---
 
